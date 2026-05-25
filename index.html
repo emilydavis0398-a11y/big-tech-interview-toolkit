@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Big Tech Interview Tools for Software Engineers</title>
+  <meta
+    name="description"
+    content="A curated list of tools for software engineers preparing for Big Tech interviews, including coding, system design, behavioral prep, AI mock interviews, whiteboarding, and offer negotiation."
+  />
+
+  <link rel="canonical" href="https://emilydavis0398-a11y.github.io/big-tech-interview-toolkit/" />
+
+  <meta property="og:title" content="Big Tech Interview Tools for Software Engineers" />
+  <meta
+    property="og:description"
+    content="A curated list of tools for coding interviews, system design, behavioral prep, AI mock interviews, whiteboarding, and offer negotiation."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://emilydavis0398-a11y.github.io/big-tech-interview-toolkit/" />
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+
+    .hero {
+      padding: 56px 0 36px;
+      max-width: 820px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 64px);
+      line-height: 1.05;
+      margin: 0 0 20px;
+      letter-spacing: -0.04em;
+    }
+
+    .intro {
+      font-size: 20px;
+      color: var(--muted);
+      margin: 0 0 24px;
+      max-width: 760px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .section {
+      margin-top: 48px;
+    }
+
+    .section h2 {
+      font-size: 30px;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+
+    .section p {
+      color: var(--muted);
+      max-width: 780px;
+    }
+
+    .category-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .category {
+      padding: 8px 12px;
+      background: var(--accent-soft);
+      color: #1d4ed8;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .tool-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+    }
+
+    .tool-card h3 {
+      font-size: 21px;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .tool-type {
+      display: inline-block;
+      color: #1d4ed8;
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .tool-card p {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0 0 16px;
+    }
+
+    .recommended-stack {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 24px;
+      background: var(--card);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .recommended-stack th,
+    .recommended-stack td {
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .recommended-stack th {
+      background: #f1f5f9;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .recommended-stack tr:last-child td {
+      border-bottom: none;
+    }
+
+    .faq {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .faq-item h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    .faq-item p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .tools-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 32px 16px;
+      }
+
+      .tools-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .recommended-stack th,
+      .recommended-stack td {
+        padding: 12px;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Big Tech Interview Tools for Software Engineers",
+    "description": "A curated list of tools for software engineers preparing for Big Tech interviews.",
+    "url": "https://emilydavis0398-a11y.github.io/big-tech-interview-toolkit/",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Skillio",
+        "url": "https://tryskillio.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "LeetCode",
+        "url": "https://leetcode.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "NeetCode",
+        "url": "https://neetcode.io"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Tech Interview Handbook",
+        "url": "https://www.techinterviewhandbook.org"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "HackerRank",
+        "url": "https://www.hackerrank.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Hello Interview",
+        "url": "https://www.hellointerview.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "ByteByteGo",
+        "url": "https://bytebytego.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Design Gurus",
+        "url": "https://www.designgurus.io"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "Exponent",
+        "url": "https://www.tryexponent.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "interviewing.io",
+        "url": "https://interviewing.io"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "Pramp",
+        "url": "https://www.pramp.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "ChatGPT",
+        "url": "https://chatgpt.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "Excalidraw",
+        "url": "https://excalidraw.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "name": "Anki",
+        "url": "https://apps.ankiweb.net"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "name": "Levels.fyi",
+        "url": "https://www.levels.fyi"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Curated toolkit for software engineering interview prep</span>
+      <h1>Big Tech Interview Tools for Software Engineers</h1>
+      <p class="intro">
+        A practical list of tools to help software engineers prepare for Big Tech interviews across coding,
+        system design, behavioral rounds, AI mock interviews, whiteboarding, progress tracking, and offer negotiation.
+      </p>
+      <p class="meta">
+        15 tools. Built for candidates preparing for companies like Google, Meta, Amazon, Apple, Microsoft, Netflix, and high-growth startups.
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="categories">
+      <h2 id="categories">Categories covered</h2>
+      <p>
+        This list focuses on tools that are useful across the full interview prep journey, from early practice to final offer discussions.
+      </p>
+
+      <div class="category-grid">
+        <span class="category">Coding interviews</span>
+        <span class="category">DSA roadmaps</span>
+        <span class="category">System design</span>
+        <span class="category">Behavioral prep</span>
+        <span class="category">Mock interviews</span>
+        <span class="category">AI interview prep</span>
+        <span class="category">Whiteboarding</span>
+        <span class="category">Spaced repetition</span>
+        <span class="category">Offer negotiation</span>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="recommended-stack">
+      <h2 id="recommended-stack">Recommended prep stack</h2>
+      <p>
+        If you do not want to use every tool, start with a simple stack that covers the major interview surfaces.
+      </p>
+
+      <table class="recommended-stack">
+        <thead>
+          <tr>
+            <th>Need</th>
+            <th>Recommended tools</th>
+            <th>Why it matters</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Coding practice</td>
+            <td>LeetCode, NeetCode, Tech Interview Handbook</td>
+            <td>Build pattern recognition for arrays, graphs, dynamic programming, trees, strings, and other common coding interview topics.</td>
+          </tr>
+          <tr>
+            <td>System design</td>
+            <td>Hello Interview, ByteByteGo, Design Gurus</td>
+            <td>Prepare for architecture, scalability, APIs, storage, tradeoffs, and senior engineering discussions.</td>
+          </tr>
+          <tr>
+            <td>Mock interviews</td>
+            <td>Skillio, interviewing.io, Exponent, Pramp</td>
+            <td>Practice under realistic interview conditions and get feedback before real interview loops.</td>
+          </tr>
+          <tr>
+            <td>Whiteboarding</td>
+            <td>Excalidraw</td>
+            <td>Useful for drawing system design diagrams, API flows, database schemas, and architecture sketches.</td>
+          </tr>
+          <tr>
+            <td>Retention</td>
+            <td>Anki</td>
+            <td>Helps retain coding patterns, design concepts, mistakes, and behavioral stories through spaced repetition.</td>
+          </tr>
+          <tr>
+            <td>Offer stage</td>
+            <td>Levels.fyi</td>
+            <td>Useful for compensation benchmarking and negotiation research once interviews convert into offers.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" aria-labelledby="tools">
+      <h2 id="tools">Tool directory</h2>
+      <p>
+        Each tool below solves a specific part of the interview preparation workflow. Use the full list as a menu, not a checklist.
+      </p>
+
+      <div class="tools-grid">
+        <article class="tool-card">
+          <h3>Skillio</h3>
+          <span class="tool-type">AI mock interviews</span>
+          <p>
+            AI-powered interview practice for candidates who want realistic mock interviews, role-specific questions, and feedback before real interview loops.
+          </p>
+          <a href="https://tryskillio.com" target="_blank" rel="noopener noreferrer">Visit Skillio</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>LeetCode</h3>
+          <span class="tool-type">Coding interviews</span>
+          <p>
+            One of the standard platforms for practicing data structures, algorithms, SQL, and company-style coding interview questions.
+          </p>
+          <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer">Visit LeetCode</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>NeetCode</h3>
+          <span class="tool-type">Coding roadmap</span>
+          <p>
+            Curated coding interview roadmaps and explanations for candidates who want structured practice instead of solving random problems.
+          </p>
+          <a href="https://neetcode.io" target="_blank" rel="noopener noreferrer">Visit NeetCode</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>Tech Interview Handbook</h3>
+          <span class="tool-type">Coding roadmap</span>
+          <p>
+            Practical software engineering interview guides, coding patterns, behavioral tips, and curated problem lists like Grind 75.
+          </p>
+          <a href="https://www.techinterviewhandbook.org" target="_blank" rel="noopener noreferrer">Visit Tech Interview Handbook</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>HackerRank</h3>
+          <span class="tool-type">Coding practice</span>
+          <p>
+            Useful for practicing coding assessments, problem-solving fundamentals, SQL, and timed technical screening-style questions.
+          </p>
+          <a href="https://www.hackerrank.com" target="_blank" rel="noopener noreferrer">Visit HackerRank</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>Hello Interview</h3>
+          <span class="tool-type">System design</span>
+          <p>
+            Strong resource for system design, low-level design, AI-enabled coding practice, and behavioral interview preparation.
+          </p>
+          <a href="https://www.hellointerview.com" target="_blank" rel="noopener noreferrer">Visit Hello Interview</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>ByteByteGo</h3>
+          <span class="tool-type">System design</span>
+          <p>
+            Visual explanations of architecture patterns, distributed systems, scalability, databases, caching, queues, and common system design problems.
+          </p>
+          <a href="https://bytebytego.com" target="_blank" rel="noopener noreferrer">Visit ByteByteGo</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>Design Gurus</h3>
+          <span class="tool-type">System design and patterns</span>
+          <p>
+            Structured courses for system design, coding patterns, object-oriented design, and interview preparation paths.
+          </p>
+          <a href="https://www.designgurus.io" target="_blank" rel="noopener noreferrer">Visit Design Gurus</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>Exponent</h3>
+          <span class="tool-type">Mock interviews</span>
+          <p>
+            Interview practice platform covering software engineering, product, data, and other tech roles, with peer practice and prep material.
+          </p>
+          <a href="https://www.tryexponent.com" target="_blank" rel="noopener noreferrer">Visit Exponent</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>interviewing.io</h3>
+          <span class="tool-type">Mock interviews</span>
+          <p>
+            Technical mock interview platform for practicing coding and system design interviews in a realistic interview format.
+          </p>
+          <a href="https://interviewing.io" target="_blank" rel="noopener noreferrer">Visit interviewing.io</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>Pramp</h3>
+          <span class="tool-type">Peer mock interviews</span>
+          <p>
+            Peer-to-peer mock interview platform for practicing coding, system design, behavioral interviews, and technical communication.
+          </p>
+          <a href="https://www.pramp.com" target="_blank" rel="noopener noreferrer">Visit Pramp</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>ChatGPT</h3>
+          <span class="tool-type">AI assistant</span>
+          <p>
+            Useful for explaining concepts, generating practice questions, reviewing behavioral stories, and simulating interviewer follow-ups.
+          </p>
+          <a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">Visit ChatGPT</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>Excalidraw</h3>
+          <span class="tool-type">Whiteboarding</span>
+          <p>
+            Lightweight visual whiteboard for drawing system design diagrams, API flows, database models, and architecture sketches.
+          </p>
+          <a href="https://excalidraw.com" target="_blank" rel="noopener noreferrer">Visit Excalidraw</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>Anki</h3>
+          <span class="tool-type">Spaced repetition</span>
+          <p>
+            Flashcard tool for retaining coding patterns, system design tradeoffs, command snippets, mistake logs, and behavioral story points.
+          </p>
+          <a href="https://apps.ankiweb.net" target="_blank" rel="noopener noreferrer">Visit Anki</a>
+        </article>
+
+        <article class="tool-card">
+          <h3>Levels.fyi</h3>
+          <span class="tool-type">Offer negotiation</span>
+          <p>
+            Compensation benchmarking tool for comparing salary, equity, bonus, level, and total compensation across tech companies.
+          </p>
+          <a href="https://www.levels.fyi" target="_blank" rel="noopener noreferrer">Visit Levels.fyi</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq">
+      <h2 id="faq">FAQ</h2>
+
+      <div class="faq">
+        <div class="faq-item">
+          <h3>What tools should I start with for Big Tech interview prep?</h3>
+          <p>
+            Start with LeetCode or NeetCode for coding, Hello Interview or ByteByteGo for system design, Skillio or interviewing.io for mock interviews, and Excalidraw for diagramming.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Do I need all these tools?</h3>
+          <p>
+            No. Most candidates need one coding platform, one system design resource, one mock interview tool, and one way to track mistakes and revision.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Which tools are most useful for senior software engineers?</h3>
+          <p>
+            Senior engineers should prioritize system design, behavioral interviews, technical communication, and mock interviews in addition to coding practice.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Where does AI interview prep fit?</h3>
+          <p>
+            AI tools are useful for repeated practice, answer review, personalized drills, and mock interview simulations. They work best when combined with real timed practice.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Last updated: May 25, 2026. This page is a curated independent resource for software engineering interview preparation.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
